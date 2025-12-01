@@ -1,0 +1,59 @@
+# Zig build artifacts
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Compiled binaries
+*.exe
+*.o
+*.so
+*.dylib
+*.dll
+
+# Lesson executables
+src/**/*.exe
+src/**/*.o
+**/01-*
+**/02-*
+**/03-*
+**/04-*
+**/05-*
+**/06-*
+**/07-*
+**/08-*
+**/09-*
+**/10-*
+**/11-*
+**/12-*
+**/13-*
+**/14-*
+**/15-*
+**/16-*
+**/17-*
+**/18-*
+**/19-*
+**/20-*
+
+# But keep .zig files
+!**/*.zig
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+deps/
+vendor/
+
+# Resources (may be large)
+# Resources (may be large)
+*.obj
+!resources/*.obj
+
+*.mtl
+*.gltf
+*.glb

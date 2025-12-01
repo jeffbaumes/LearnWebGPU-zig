@@ -1,0 +1,19 @@
+.{
+    .name = .wysiwgpu,
+    .fingerprint = 0x17f3018e9107cd6b,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.15.0",
+    .dependencies = .{
+        // No external Zig dependencies - using wgpu-native C library directly
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "deps",
+        "README.md",
+        "CLAUDE.md",
+        "GETTING_STARTED.md",
+        "LESSON_TEMPLATE.zig",
+    },
+}
